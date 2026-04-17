@@ -1,3 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a1a;
+  font-family: Arial, sans-serif;
+}
+
+.scorecard {
+  position: fixed;
+  left: 10px;
+  top: 10px;
+  width: 100px;
+  background-color: rgba(0, 0, 0, 0.9);
+  border: 2px solid #00ffff;
+  border-radius: 5px;
+  padding: 8px;
+  z-index: 100;
+}
+
+.score-box {
+  margin-bottom: 6px;
+  text-align: center;
+}
+
+.score-box h2 {
+  color: #00ffff;
+  font-size: 9px;
+  margin-bottom: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.score-value {
+  color: #00ff00;
+  font-size: 18px;
+  font-weight: bold;
+  text-shadow: 0 0 5px #00ff00;
+}
+
 .rod {
   width: 150px;
   height: 22px;
@@ -5,27 +48,17 @@
   border-radius: 20px;
   position: fixed;
 }
-.top {
-  top: 0%;
-}
-.bottom {
-  top: 97%;
-}
+
 #ball {
   height: 20px;
   width: 20px;
   background-color: black;
   border-radius: 50%;
   position: fixed;
-  top: 22px;
-  left: 65px;
-  transition-delay: 1s;
-  transition-property: all;
+  box-shadow: 0 0 10px #ffff00;
 }
+
 #box {
-  /* height: 95vh;
-    width:80vw ;
-    border: 1px solid black; */
   position: relative;
-  /* margin-left: 10vw; */
+}
 }

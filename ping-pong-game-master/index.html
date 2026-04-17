@@ -5,22 +5,25 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <title>Ping Pong</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link
-      rel="stylesh
-    eet"
-      type="text/css"
-      media="screen"
-      href="main.css"
-    />
-    <script src="main.js"></script>
+    <link rel="stylesheet" type="text/css" media="screen" href="main.css" />
   </head>
   <body>
+    <div class="scorecard">
+      <div class="score-box">
+        <h2>Current Score</h2>
+        <p id="currentScore" class="score-value">0</p>
+      </div>
+      <div class="score-box">
+        <h2>Highest Score</h2>
+        <p id="highestScore" class="score-value">0</p>
+      </div>
+    </div>
+    
     <div id="box">
       <div class="rod top"></div>
       <div class="rod bottom"></div>
       <div id="ball"></div>
     </div>
-
     <script src="main.js"></script>
   </body>
 </html>
